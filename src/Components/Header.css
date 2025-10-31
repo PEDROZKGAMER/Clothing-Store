@@ -1,16 +1,10 @@
-:root{
-    --primary-color: red;
-    --second-color: orange;
-    --effect-color: orangered;
-}
-
 header{
     display: flex;
     justify-content: space-between;
     padding: 20px 40px;
     align-items: center;
-    background-color: white;
-    color: black;
+    background-color: var(--white-color);
+    color: var(--black-color);
 }
 
 .logo_tipoH{
@@ -33,7 +27,7 @@ header{
 .carrinhocompras{
     padding: 12px;
     border-radius: 20px;
-    border: 2px solid white;
+    border: 2px solid var(--white-color);
 }
 
 .carrinhocompras:hover{
@@ -47,25 +41,25 @@ header{
 }
 
 .barra_pesquisa input{
-    background-color: #f5f0e8;
-    color: black;
+    background-color: var(--white-color);
+    color: var(--black-color);
     border-radius: 20px;
-    border: 2px solid gray;
+    border: 2px solid var(--gray-color);
     padding: 5px;
-    transition: 0.3s easegit push origin main;
+    transition: 0.3s ease;
 }
 
 .barra_pesquisa input:hover{
-    border-color: orangered;
+    border-color: var(--effect-color);
 }
 
 .barra_pesquisa button{
-    background-color: #f5f0e8;
+    background-color: var(--white-color);
     border-radius: 30px;
     padding: 3px;
     transition: 0.3s ease;
 }
 
 .barra_pesquisa button:hover{
-    background-color: orangered;
+    background-color: var(--effect-color);
 }
