@@ -1,0 +1,71 @@
+:root{
+    --primary-color: red;
+    --second-color: orange;
+    --effect-color: orangered;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    background-color: white;
+    color: black;
+}
+
+.logo_tipoH{
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.Navegacao ul{
+    display: flex;
+    gap: 30px;
+    transition: 0.3s ease-in-out;
+    font-weight: bold;
+}
+
+.Navegacao li:hover{
+    color: var(--effect-color);
+    transition: 0.3s;
+}
+
+.carrinhocompras{
+    padding: 12px;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+
+.carrinhocompras:hover{
+    border-color: var(--effect-color);
+    transition: 0.3s;
+}
+
+.barra_pesquisa{
+    display: flex;
+    gap: 10px;
+}
+
+.barra_pesquisa input{
+    background-color: #f5f0e8;
+    color: black;
+    border-radius: 20px;
+    border: 2px solid gray;
+    padding: 5px;
+    transition: 0.3s easegit push origin main;
+}
+
+.barra_pesquisa input:hover{
+    border-color: orangered;
+}
+
+.barra_pesquisa button{
+    background-color: #f5f0e8;
+    border-radius: 30px;
+    padding: 3px;
+    transition: 0.3s ease;
+}
+
+.barra_pesquisa button:hover{
+    background-color: orangered;
+}
