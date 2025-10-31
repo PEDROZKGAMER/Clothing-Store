@@ -9,7 +9,11 @@
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
+<<<<<<< HEAD
   background: var(--gradiant-white);
+=======
+  background: linear-gradient(to bottom, #fbf3e6 0%, #fdf8f8 100%);
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   padding: 4rem 8%;
   border-radius: 1rem;
   gap: 2rem;
@@ -22,19 +26,32 @@
 
 .boas_vindas h2 {
   font-size: 2.5rem;
+<<<<<<< HEAD
   color: var(--gray-color);
+=======
+  color: #333;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   margin-bottom: 1rem;
 }
 
 .boas_vindas p {
   font-size: 1.2rem;
+<<<<<<< HEAD
   color: var(--gray-color);
+=======
+  color: #555;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   margin-bottom: 1.5rem;
 }
 
 .botao_loja {
+<<<<<<< HEAD
   background-color: var(--gray-color);
   color: var(--white-color);
+=======
+  background-color: #333;
+  color: white;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   font-size: 1rem;
   font-weight: 600;
   padding: 0.8rem 1.5rem;
@@ -45,7 +62,11 @@
 }
 
 .botao_loja:hover {
+<<<<<<< HEAD
   background-color: var(--black-color);
+=======
+  background-color: #000;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   transform: scale(1.05);
 }
 
@@ -70,7 +91,11 @@
 
 /* Card */
 .card {
+<<<<<<< HEAD
   background-color: var(--pale-peach);
+=======
+  background-color: #e9d3b3;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   border-radius: 20px;
   padding: 15px;
   max-width: 250px;
@@ -80,7 +105,11 @@
   justify-content: space-between;
   position: relative;
   overflow: hidden;
+<<<<<<< HEAD
   box-shadow: var(--box-shadow-first);
+=======
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -91,7 +120,16 @@
   left: -75%;
   width: 50%;
   height: 100%;
+<<<<<<< HEAD
   background: var(--gradiant-black-gray);
+=======
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   transform: skewX(-25deg);
 }
 
@@ -111,7 +149,11 @@
 
 .card:hover {
   transform: translateY(-5px);
+<<<<<<< HEAD
   box-shadow: var(--box-shadow-first);
+=======
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
 
 /* Imagem */
@@ -125,31 +167,53 @@
 /* Texto dentro do card */
 .card h2 {
   font-size: 1rem;
+<<<<<<< HEAD
   color: var(--gray-color);
 }
 
 .card h3{
   background-color: var(--black-color);
   color: var(--white-color);
+=======
+  color: #333;
+}
+
+.card h3{
+  background-color: black;
+  color: white;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   border-radius: 15px;
   padding: 4px;
   position: absolute;
 }
 
 .avaliacao{
+<<<<<<< HEAD
   color: var(--black-color) !important;
+=======
+  color: #000000 !important;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
 
 .card p {
   font-weight: bold;
   margin: 4px 0;
+<<<<<<< HEAD
   color: var(--green-color);
+=======
+  color: green;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
 
 /* Botão comprar */
 .comprar_btn {
+<<<<<<< HEAD
   background-color: var(--red-color);
   color: var(--white-color);
+=======
+  background-color: rgb(218, 32, 32);
+  color: white;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
   padding: 8px 10px;
   border-radius: 8px;
   text-decoration: none;
@@ -161,5 +225,9 @@
 
 .comprar_btn:hover {
   transform: scale(1.1);
+<<<<<<< HEAD
   background-color: var(--red-color);
+=======
+  background-color: rgb(255, 50, 50);
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }

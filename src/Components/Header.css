@@ -1,10 +1,24 @@
+<<<<<<< HEAD
+=======
+:root{
+    --primary-color: red;
+    --second-color: orange;
+    --effect-color: orangered;
+}
+
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 header{
     display: flex;
     justify-content: space-between;
     padding: 20px 40px;
     align-items: center;
+<<<<<<< HEAD
     background-color: var(--white-color);
     color: var(--black-color);
+=======
+    background-color: white;
+    color: black;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
 
 .logo_tipoH{
@@ -27,7 +41,11 @@ header{
 .carrinhocompras{
     padding: 12px;
     border-radius: 20px;
+<<<<<<< HEAD
     border: 2px solid var(--white-color);
+=======
+    border: 2px solid white;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
 
 .carrinhocompras:hover{
@@ -41,25 +59,44 @@ header{
 }
 
 .barra_pesquisa input{
+<<<<<<< HEAD
     background-color: var(--white-color);
     color: var(--black-color);
     border-radius: 20px;
     border: 2px solid var(--gray-color);
+=======
+    background-color: #f5f0e8;
+    color: black;
+    border-radius: 20px;
+    border: 2px solid gray;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
     padding: 5px;
     transition: 0.3s ease;
 }
 
 .barra_pesquisa input:hover{
+<<<<<<< HEAD
     border-color: var(--effect-color);
 }
 
 .barra_pesquisa button{
     background-color: var(--white-color);
+=======
+    border-color: orangered;
+}
+
+.barra_pesquisa button{
+    background-color: #f5f0e8;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
     border-radius: 30px;
     padding: 3px;
     transition: 0.3s ease;
 }
 
 .barra_pesquisa button:hover{
+<<<<<<< HEAD
     background-color: var(--effect-color);
+=======
+    background-color: orangered;
+>>>>>>> 7c83f8d4e337aa1bdc7cd40a9dc4f41579b2735c
 }
