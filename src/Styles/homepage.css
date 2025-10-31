@@ -59,58 +59,33 @@
   transition: transform 0.3s ease;
 }
 
-/* Grade de produtos */
+/* GRADE DE PRODUTOS */
 .cards_produtos {
+  background-color: var(--pale-peach);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 40px;
   padding: 40px;
 }
 
-/* Card */
+/* CARD DE PRODUTO */
 .card {
-  background-color: var(--pale-peach);
+  background-color: var(--white-color);
   border-radius: 20px;
-  padding: 15px;
-  max-width: 250px;
-  height: 400px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  align-items: flex-start;
+  justify-content: flex-start;
   position: relative;
   overflow: hidden;
-  box-shadow: var(--box-shadow-first);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -75%;
-  width: 50%;
-  height: 100%;
-  background: var(--gradiant-black-gray);
-  transform: skewX(-25deg);
-}
-
-/* animação quando passa o mouse */
-.card:hover::before {
-  animation: shine 0.8s ease;
-}
-
-@keyframes shine {
-  0% {
-    left: -75%;
-  }
-  100% {
-    left: 125%;
-  }
-}
-
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--box-shadow-first);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
 }
 
 /* Imagem */
@@ -119,46 +94,61 @@
   height: 180px;
   object-fit: cover;
   border-radius: 15px;
+  margin-bottom: 10px;
 }
 
-/* Texto dentro do card */
+/* Nome do produto */
 .card h2 {
-  font-size: 1rem;
-  color: var(--gray-color);
+  font-size: 1.1rem;
+  color: var(--black-color);
+  font-weight: 600;
+  margin-bottom: 5px;
 }
 
-.card h3 {
-  background-color: var(--black-color);
-  color: var(--white-color);
-  border-radius: 15px;
-  padding: 4px;
-  position: absolute;
-}
-
+/* Avaliação */
 .avaliacao {
-  color: var(--black-color) !important;
-}
-
-.card p {
-  font-weight: bold;
+  color: gold;
+  font-size: 0.9rem;
   margin: 4px 0;
-  color: var(--green-color);
 }
 
-/* Botão comprar */
+/* Preço */
+.card p {
+  font-weight: 700;
+  margin: 5px 0;
+  color: var(--green-color);
+  font-size: 1rem;
+}
+
+/* Desconto (badge) */
+.card h3 {
+  background-color: var(--tomato-color);
+  color: var(--white-color);
+  border-radius: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 0.8rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Botão de comprar */
 .comprar_btn {
   background-color: var(--red-color);
   color: var(--white-color);
-  padding: 8px 10px;
-  border-radius: 8px;
+  padding: 6px 12px;
+  border-radius: 10px;
   text-decoration: none;
   position: absolute;
-  left: 77%;
-  font-size: 1.2rem;
+  bottom: 10px;
+  right: 10px;
+  font-size: 0.9rem;
   transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .comprar_btn:hover {
-  transform: scale(1.1);
-  background-color: var(--red-color);
+  transform: scale(1.05);
+  background-color: var(--black-color);
 }
